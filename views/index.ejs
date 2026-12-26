@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mini
+        WhatsApp
+    </title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h3>All Chats</h3><br>
+    <form method="GET" action="/chats/new">
+        <button>New Chat</button>
+    </form>
+    <br>
+    <hr>
+    <hr>
+    <br><br>
+
+
+
+    <%for (let chat of chats){%>
+        <div class="chat">
+            <p><b>From:<%=chat.from%>
+                </b></p>
+            <p>Received: <i>
+                    <%=chat.to%>
+                </i>
+            </p>
+            <div class="msg">
+                <p>msg:<%=chat.msg%>
+                </p>
+            </div>
+            <hr>
+
+        </div>
+        <br><br>
+        <%}%>
+
+
+
+
+</body>
+
+</html>

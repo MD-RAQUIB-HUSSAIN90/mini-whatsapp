@@ -1,0 +1,126 @@
+/* body {
+  margin-left: 20px;
+}
+.chat {
+  padding: 20px;
+  border-radius: 15px;
+display: inline-block;
+  background-color: rgb(193, 213, 231);
+}
+
+.msg {
+  background-color: dodgerblue;
+} */
+
+
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: #efeae2;
+    color: #222;
+    min-height: 100vh;
+    padding: 40px 20px;
+}
+
+/* Main Heading */
+h3 {
+    max-width: 750px;
+    margin: 0 auto;
+    background: #075e54;
+    color: white;
+    padding: 22px 25px;
+    font-size: 24px;
+    font-weight: 700;
+    border-radius: 14px 14px 0 0;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+/* Hide Default Horizontal Lines */
+hr {
+    display: none;
+}
+
+/* Chat Card */
+.chat {
+    max-width: 750px;
+    margin: 15px auto;
+    padding: 22px 25px;
+    background: #ffffff;
+    border-radius: 14px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+    transition: all 0.3s ease;
+    border-left: 5px solid #dbbd12;
+}
+
+.chat:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 7px 20px rgba(0, 0, 0, 0.10);
+}
+
+/* Sender */
+.chat p {
+    font-size: 14px;
+    color: #667781;
+    margin-bottom: 12px;
+    line-height: 1.6;
+}
+
+.chat p b {
+    color: #075e54;
+    font-size: 15px;
+    font-weight: 700;
+}
+
+/* Message Box */
+.msg {
+    background: #d9fdd3;
+    padding: 14px 18px;
+    border-radius: 12px 12px 12px 3px;
+    margin-top: 15px;
+    display: inline-block;
+    max-width: 100%;
+}
+
+.msg p {
+    color: #303b36;
+    font-size: 15px;
+    margin: 0;
+    font-weight: 500;
+    overflow-wrap: anywhere;
+}
+
+/* Mobile Responsive */
+@media (max-width: 600px) {
+    body {
+        padding: 20px 12px;
+    }
+
+    h3 {
+        font-size: 20px;
+        padding: 18px;
+    }
+
+    .chat {
+        padding: 18px;
+    }
+
+    .msg {
+        padding: 12px 14px;
+    }
+}
+
+
+
+
+
+
+
+
