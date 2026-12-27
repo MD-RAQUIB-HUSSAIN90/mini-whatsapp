@@ -34,8 +34,19 @@
             <div class="msg">
                 <p>msg:<%=chat.msg%>
                 </p>
+
+                <form mathod="GET" action="/chats/<%= chat._id%>/edit">
+                    <button>edit</button>
+                </form>
             </div>
             <hr>
+            <p>
+                <%=chat.created_at.toString().split(" ")[4]%></p>
+           
+            <p><%=chat.created_at.toString().split(" ").slice(0, 4).join(" -")%>
+            </p>
+
+
 
         </div>
         <br><br>

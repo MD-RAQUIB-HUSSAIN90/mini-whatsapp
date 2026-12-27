@@ -46,13 +46,21 @@ app.post("/chats", (req, res) => {
     .save()
     .then((res) => {
       console.log("chat was saved");
-     res.send(res)
     })
     .catch((err) => {
-      console.log(err);
-      res.status(500).send("Error saving chat");
+      console.log("Somehing was wrong..?");
     });
+  res.redirect("/chats");
 });
+
+// Edit Route
+
+app.get("/chats/:id/edit", async(req, res) => {
+const {id}=req.params;
+const chat= await Chat.findById(id);
+res.render("edit.ejs",{chat});
+});
+
 
 app.listen(port, () => {
   console.log(`Server is running on port ${port}`);
